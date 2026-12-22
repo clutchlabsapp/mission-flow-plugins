@@ -1,4 +1,22 @@
 # The plugins MissionFlow offers under Setup › Plugins.
 # README.md says what each line means and how to add a plugin.
 format: 1
-plugins: []
+plugins:
+  - id: eventlist
+    name: Upcoming Events
+    summary: A sample MissionFlow plugin that lists your upcoming events for your website. Anyone can call it, with no token.
+    author: MissionFlow
+    category: calendar
+    repo: github.com/clutchlabsapp/mf-plugins-events
+    version: 1.0.0
+    commit: 486578daa7f94df7d7a387daed7bae0c7510cf7f
+    requires: v2026.12.21
+  - id: mcp
+    name: AI Assistant Tools
+    summary: Lets an AI assistant look things up in MissionFlow over MCP, and add tasks and notes if you allow it.
+    author: MissionFlow
+    category: tools
+    repo: github.com/clutchlabsapp/mf-plugins-events
+    version: 1.0.0
+    commit: 486578daa7f94df7d7a387daed7bae0c7510cf7f
+    requires: v2026.12.21
