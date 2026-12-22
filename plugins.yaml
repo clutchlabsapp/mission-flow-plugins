@@ -1,13 +1,4 @@
-version: v2026.12.20-rc4
-plugins:
-  - name: Grant Tracking
-    description: |
-      This is a simple plugin to demonstrate creating objects, screens, and logic in MissionFlow.
-      It allows you to track grants in a robust way, linking the idea of fundraisers to particular people and groups.
-    url: github.com/clutchlabsapp/mission-flow/exampls/plugins/grants
-    needs_permissions:
-      - create_objects
-      - create_fields
-      - create_screens
-      - create_logic
-      - run_logic
+# The plugins MissionFlow offers under Setup › Plugins.
+# README.md says what each line means and how to add a plugin.
+format: 1
+plugins: []
