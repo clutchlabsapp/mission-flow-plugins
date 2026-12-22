@@ -16,7 +16,7 @@ plugins:
     summary: Lets an AI assistant look things up in MissionFlow over MCP, and add tasks and notes if you allow it.
     author: MissionFlow
     category: tools
-    repo: github.com/clutchlabsapp/mf-plugins-events
+    repo: github.com/clutchlabsapp/mf-plugins-mcp
     version: 1.0.0
     commit: 486578daa7f94df7d7a387daed7bae0c7510cf7f
     requires: v2026.12.21
