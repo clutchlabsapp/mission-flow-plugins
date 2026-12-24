@@ -18,7 +18,7 @@ plugins:
     author: MissionFlow
     category: fundraising
     repo: github.com/owner/repository
-    version: v2026.12.21
+    version: 1.0.0
     commit: 0123456789abcdef0123456789abcdef01234567
     requires: v2026.12.21
 ```
