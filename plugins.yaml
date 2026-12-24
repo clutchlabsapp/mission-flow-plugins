@@ -24,7 +24,7 @@ plugins:
     name: Grant Tracking
     summary: Funders, the grants they make, and a page to see each funder's grants at a glance.
     author: MissionFlow
-    category: integrations
+    category: fundraising
     repo: github.com/clutchlabsapp/mf-plugins-grants
     version: 1.0.0
     commit: 4d6db20767d4bac137f0fcdd51c2d7979d735ad0
