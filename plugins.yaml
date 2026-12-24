@@ -6,7 +6,7 @@ plugins:
     name: Upcoming Events
     summary: A sample MissionFlow plugin that lists your upcoming events for your website. Anyone can call it, with no token.
     author: MissionFlow
-    category: calendar
+    category: events
     repo: github.com/clutchlabsapp/mf-plugins-events
     version: 1.0.0
     commit: 486578daa7f94df7d7a387daed7bae0c7510cf7f
