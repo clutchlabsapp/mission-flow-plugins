@@ -15,8 +15,17 @@ plugins:
     name: AI Assistant Tools
     summary: Lets an AI assistant look things up in MissionFlow over MCP, and add tasks and notes if you allow it.
     author: MissionFlow
-    category: tools
+    category: integrations
     repo: github.com/clutchlabsapp/mf-plugins-mcp
     version: 1.0.0
     commit: 4fc9e5a38cef5173fefd1ffdc08f31d03cb014d5
+    requires: v2026.12.21
+  - id: grants
+    name: Grant Tracking
+    summary: Funders, the grants they make, and a page to see each funder's grants at a glance.
+    author: MissionFlow
+    category: integrations
+    repo: github.com/clutchlabsapp/mf-plugins-grants
+    version: 1.0.0
+    commit: 4d6db20767d4bac137f0fcdd51c2d7979d735ad0
     requires: v2026.12.21
