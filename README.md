@@ -1,4 +1,4 @@
-# mission-flow-plugins
+# Plugins for MissionFlow
 
 The list of plugins [MissionFlow](https://getmissionflow.org) offers under
 **Setup › Plugins › Browse plugins**. It's one file, [`plugins.yaml`](plugins.yaml).
