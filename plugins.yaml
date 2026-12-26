@@ -31,7 +31,7 @@ plugins:
     requires: v2026.12.25
   - id: publictracker
     name: Public Tracker
-    summary: Web pages that show your community the work under way, as a board or a roadmap. Each page is one file you put on your own website, and it shows your tasks as they are now.
+    summary: Web pages that show your community the work under way, generates a page you add to your own site.
     author: MissionFlow
     category: integrations
     repo: github.com/clutchlabsapp/mf-plugins-public-tracker
