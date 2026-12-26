@@ -26,6 +26,15 @@ plugins:
     author: MissionFlow
     category: fundraising
     repo: github.com/clutchlabsapp/mf-plugins-grants
-    version: 1.1.0
-    commit: c23b6c09fc84cd0c7825709e8243233c5559285b
-    requires: v2026.12.21
+    version: 1.1.1
+    commit: afc873b3fed3089999d93fa4234036b8262de897
+    requires: v2026.12.25
+  - id: publictracker
+    name: Public Tracker
+    summary: Web pages that show your community the work under way, as a board or a roadmap. Each page is one file you put on your own website, and it shows your tasks as they are now.
+    author: MissionFlow
+    category: integrations
+    repo: github.com/clutchlabsapp/mf-plugins-public-tracker
+    version: 1.0.0
+    commit: fecf844e832b7c3f61d8719bdb52bb18f91dffe9
+    requires: v2026.12.25
