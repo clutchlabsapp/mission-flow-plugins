@@ -32,7 +32,7 @@ plugins:
   - id: publictracker
     name: Public Tracker
     summary: Web pages that show your community the work under way, generates a page you add to your own site.
-    author: MissionFlow
+    author: Clutch Labs
     category: integrations
     repo: github.com/clutchlabsapp/mf-plugins-public-tracker
     version: 1.0.0
