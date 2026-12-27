@@ -38,3 +38,12 @@ plugins:
     version: 1.0.0
     commit: fe426f2080971017bde06382bda8b647e76112d2
     requires: v2026.12.25
+  - id: automation
+    name: Automation Rules
+    summary: Rules that create a record, update a record or send an email when a record is added or changed.
+    author: MissionFlow
+    category: integrations
+    repo: github.com/clutchlabsapp/mf-plugins-automation-rules
+    version: 1.0.0
+    commit: c9cd08c88a9861cfc34808ea786b3a7102d6f800
+    requires: v2026.12.26
