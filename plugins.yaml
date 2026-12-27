@@ -45,5 +45,5 @@ plugins:
     category: integrations
     repo: github.com/clutchlabsapp/mf-plugins-automation-rules
     version: 1.0.0
-    commit: c9cd08c88a9861cfc34808ea786b3a7102d6f800
+    commit: ba89da62b7ccb563034d4a6354c5a18bc7e49be6
     requires: v2026.12.26
