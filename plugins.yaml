@@ -35,9 +35,9 @@ plugins:
     author: Clutch Labs
     category: integrations
     repo: github.com/clutchlabsapp/mf-plugins-public-tracker
-    version: 1.0.0
-    commit: fe426f2080971017bde06382bda8b647e76112d2
-    requires: v2026.12.25
+    version: 1.1.0
+    commit: 981d35fd2b05584e98e47006d7d670981893c4ae
+    requires: v2026.12.28
   - id: automation
     name: Automation Rules
     summary: Rules that create a record, update a record or send an email when a record is added or changed.
