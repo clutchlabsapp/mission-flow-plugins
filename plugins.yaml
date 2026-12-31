@@ -17,9 +17,9 @@ plugins:
     author: MissionFlow
     category: integrations
     repo: github.com/clutchlabsapp/mf-plugins-mcp
-    version: 1.1.0
-    commit: 2c646908e58778381c2f119d48e3f64c3e10fb35
-    requires: v2026.12.21
+    version: 2.0.0
+    commit: c1f58ad0cb46e0f57980cb154725a11944f3b57a
+    requires: v2026.12.30
   - id: grants
     name: Grant Tracking
     summary: Funders, the grants they make, and a page to see each funder's grants at a glance.
