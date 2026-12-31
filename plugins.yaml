@@ -47,3 +47,12 @@ plugins:
     version: 1.0.0
     commit: ba89da62b7ccb563034d4a6354c5a18bc7e49be6
     requires: v2026.12.26
+  - id: mcsync
+    name: Mailchimp Sync
+    summary: Keeps one Mailchimp tag per Initiative in step with its members, and ticks "Do Not Contact" when Mailchimp has dropped someone.
+    author: MissionFlow
+    category: integrations
+    repo: github.com/clutchlabsapp/mf-plugins-mailchimp
+    version: 1.0.0
+    commit: 9e2abbc0e00b6d61b11cb0d80d6d31c5eefe4ac8
+    requires: v2026.12.30
